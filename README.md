@@ -70,4 +70,5 @@ Want to tweak the feel? Everything lives in one clean table at lines `26–55`:
 - **No external dependencies** — Single `.luau` script.
 
 Author **Vlad Corvi**
+
 Special thanks to **Avalanche Studios**.
