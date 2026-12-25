@@ -1,4 +1,4 @@
-<img width="2720" height="1530" alt="Woman_using_grapple_hook_banner_96a76412" src="https://github.com/user-attachments/assets/d983318e-2e8f-4c36-bcd6-76809a1d3b00"/>
+<img width="2720" height="1530" alt="Woman_performing_grapple_hook_ac…_6a897f30" src="https://github.com/user-attachments/assets/3f1db569-809d-46ab-a9e0-8fece35ed901" />
 # Grapple Hook & Wingsuit — Just Cause 4 Style (`GTA VIse`)
 • Momentum-driven grappling hook, 2-point physics slingshot tethers, and a Just Cause 4 flying wingsuit for **GTA(`1.0.2.1`)** running on **VISE (`vise-luau.asi`)**.
 >
