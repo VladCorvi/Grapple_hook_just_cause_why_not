@@ -1,7 +1,7 @@
 <img width="2720" height="1530" alt="Woman_using_grapple_hook_banner_96a76412" src="https://github.com/user-attachments/assets/d983318e-2e8f-4c36-bcd6-76809a1d3b00"/>
  **GTA VIse mod** — Just Cause 4-style **grappling hook🪝** + **2-point slingshot physics tether** written in pure Luau for **VISE**.
 
-> **TL;DR:** Zip up to **200 m**, auto-mantle onto roofs, hijack motorcycles mid-air, surf car roofs while shooting, and slingshot parked or moving cars together with pure RAGE9 physics. **1 file. Zero custom anim packs. Drop in & play.**
+> **TL;DR:** Zip up to **200 m**, auto-mantle onto roofs, surf car roofs while shooting, and slingshot parked or moving cars together with pure RAGE9 physics. **1 file. Zero custom anim packs. Drop in & play.**
 
 ---
 
