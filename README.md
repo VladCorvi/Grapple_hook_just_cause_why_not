@@ -1,4 +1,4 @@
-
+<img width="2720" height="1530" alt="Woman_using_grapple_hook_banner_96a76412" src="https://github.com/user-attachments/assets/d983318e-2e8f-4c36-bcd6-76809a1d3b00"/>
  **GTA VIse mod** — Just Cause 4-style **grappling hook🪝** + **2-point slingshot physics tether** written in pure Luau for **VISE**.
 
 > **TL;DR:** Zip up to **200 m**, auto-mantle onto roofs, hijack motorcycles mid-air, surf car roofs while shooting, and slingshot parked or moving cars together with pure RAGE9 physics. **1 file. Zero custom anim packs. Drop in & play.**
@@ -12,8 +12,7 @@
 - **2-Point Slingshot Tethers (up to 3)** — Tie cars to cars, poles, or peds (`50 m` range). Smooth ramp-up -> peak-speed slingshot snap -> real RAGE9 physics momentum.
 - **Solid 3D Car Targeting** — Uses live 3D OBB vehicle bounds so your aim never pierces through windows or doors onto the road.
 - **Mid-Flight Motorcycle Hijack** — Grapple a bike/quad to eject the rider and drop straight into the driver's seat at full speed.
-- **Car Roof Surfing & Wall Swing** — Walk on moving roofs or swing across walls while keeping full aim/shoot control.<img width="2720" height="1530" alt="Woman_using_grapple_hook_banner_96a76412" src="https://github.com/user-attachments/assets/d983318e-2e8f-4c36-bcd6-76809a1d3b00" />
-
+- **Car Roof Surfing & Wall Swing** — Walk on moving roofs or swing across walls while keeping full aim/shoot control.
 - **100% Client-Only** — Uses native GTA VI animations + VISE FK pose bridge. No external asset packs required.
 
 ---
