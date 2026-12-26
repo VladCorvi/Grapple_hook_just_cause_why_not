@@ -29,7 +29,7 @@ Momentum-driven **Just Cause 4-style** parkour grappling hook, aerodynamic **fly
 
 | Action | Gamepad (Xbox / PS) | Keyboard / Mouse |
 | :--- | :--- | :--- |
-| Grapple aim (target ring + fall immunity) | Hold **LB / L1** | Hold **Q** |
+| Grapple aim (target ring + fall immunity) | Hold **LT / L2** | Hold **Right Mouse Button** |
 | Fire / chain-retarget grapple (up to 200 m) | **LB / L1 + X / □** | **Q + Space** |
 | Jump / ledge climb in flight (no modifier) | **X / □** | **Space** |
 | Deploy wingsuit (hold 0.22 s while grappling) | **A / ✕** | **Shift** |
