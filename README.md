@@ -42,7 +42,7 @@ Momentum-driven **Just Cause 4-style** parkour grappling hook, aerodynamic **fly
 | Reel-in active tethers | **D-Pad Up** | **G** |
 | Cut all active tethers | **D-Pad Down** | **Z** |
 | Vehicle grapple slingshot boost | Double-tap **LB / L1** | Double-tap **Q** |
-| Emergency detach / unstuck & clear tethers | — | **X** |
+| Emergency detach / unstuck & clear tethers | Hold **B** | **X** |
 | Toggle mod ON / OFF (avoids `F7` conflicts) | — | **F8** |
 
 ## Installation
