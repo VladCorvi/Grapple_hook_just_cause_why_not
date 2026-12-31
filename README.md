@@ -25,7 +25,7 @@ Momentum-driven **Just Cause 4-style** parkour grappling hook, aerodynamic **fly
   - Double-tap the grapple modifier inside **any** vehicle to fire a grapple cable and slingshot-pull your vehicle (hold up to **2.2 s** for a charged surge up to **95 m/s / ~342 km/h**).
   - Eject drivers/pilots and warp straight into cars, helicopters, or planes mid-flight.
 
-## Controls (v1.3.0 — Just Cause 4 + Arkham Layout)
+## Controls
 
 | Action | Gamepad (Xbox / PS) | Keyboard / Mouse |
 | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Momentum-driven **Just Cause 4-style** parkour grappling hook, aerodynamic **fly
 
 ## Changelog
 
-### v1.3.0
+### v2.0.7
 - Remapped all gamepad and keyboard controls to a **Just Cause 4 + Batman Arkham** layout (`LB/L1` grapple modifier, `RB/R1` NPC pull, `D-Pad Up/Down` tether reel & cut, `B/○` close wingsuit).
 - Matched keyboard equivalents (`Q`, `Space`, `Shift`, `R`, `C/Ctrl`, `G`, `Z`, `F`).
 - Kept `F8` as the mod toggle for full compatibility with `PayneDive` (`F7`).
